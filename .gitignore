@@ -1,0 +1,51 @@
+# Unity generated files
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Mm]emoryCaptures/
+
+# User-specific files
+[Dd]ebug/
+*.pidb
+*.suo
+*.user
+*.userprefs
+*.unityproj
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# Visual Studio / Rider
+.vs/
+.idea/
+*.csproj
+*.unityproj
+*.sln
+*.sln.*
+*.user
+*.userosscache
+*.suo
+*.tmp
+*.pidb
+*.booproj
+*.svd
+
+# Unity Asset Store tools
+[Aa]ssets/AssetStoreTools*
+
+# Auto-generated JetBrains Rider plugin
+[Aa]ssets/Plugins/Editor/JetBrains*
+
+# Builds
+[Bb]uilds/
+[Bb]uild/
+[Bb]inaries/
+
+# Crash Reports
+sysinfo.txt
